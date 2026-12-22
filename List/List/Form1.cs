@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -16,8 +16,10 @@ namespace List
     {
         //sehirler adında bir List tanımladık.
         //Burada tanımlamamızın sebebi; tüm metodlarda kullanabilmek için global olarak tanımladık.
+        
         List<string> sehirler = new List<string>();
-        //bir başka list tanımladık. Bu list'in elemanları tuple tipindedir. Tuple tipinde elemanlar birden fazla veri tipini tek bir değişkende tutmamızı sağlar.
+        //bir başka list tanımladık. 
+
         List<string> city = new List<string>{ "Kütahya", "Mardin", "Ankara" };
 
         //ogrenciler isimli list'in elemanları tuple tipindedir. Böylelikle birden fazla öğrenciye birden fazla veri kaydedeceğimiz bir list oluşturmuş olduk. Örneğin; ogrenciler list'inde bir öğrencinin numarası, adı soyadı ve genel not ortalaması gibi bilgileri tek bir tuple tipinde tutabiliriz.
@@ -99,8 +101,8 @@ namespace List
             listBox1.Items.AddRange(sehirler.ToArray());
             //RemoveRange metodu belirtilen indisten itibaren belirtilen sayıda elemanı siler.
             int startIndex = 2;
-            int endIndex = 3;
-            sehirler.RemoveRange(startIndex, sehirler.Count-endIndex);
+            int count = 3;
+            sehirler.RemoveRange(startIndex, count);
         }
 
         private void btnTupleList_Click(object sender, EventArgs e)
